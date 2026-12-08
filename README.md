@@ -59,4 +59,6 @@ Based on the dashboard:
 - Total COGS: $348,839
 
 **7 Screenshot of Dashboard**
- ![Dashboard Preview].(https://github.com/tejashaladkar/NEXORA-Outdoor-Gear-Sales-Profitability-Dashboard/blob/main/NEXORA%20Outdoor%20Gear%20Dashboard%20image.png)
+ <p align="center">
+  <img src="https://github.com/tejashaladkar/NEXORA-Outdoor-Gear-Sales-Profitability-Dashboard/blob/main/NEXORA%20Outdoor%20Gear%20Dashboard%20image.png?raw=true" width="850" alt="NEXORA Dashboard">
+</p>
