@@ -1,11 +1,13 @@
 # NEXORA-Outdoor-Gear-Sales-Profitability-Dashboard
 
 **1 Project Overview**
+
 This project focuses on analyzing sales performance and profitability for NEXORA Outdoor Gear using Microsoft Excel.
 The objective was to transform raw sales data into meaningful business insights through data cleaning, calculated columns, Pivot Tables, Pivot Charts, and an interactive dashboard.
 The dashboard provides an overview of revenue, gross profit, profit margin, units sold, orders, and Cost of Goods Sold (COGS), helping businesses understand their sales performance across different regions, countries, product categories, and sales channels.
 
 **2 Business Problem**
+
 NEXORA Outdoor Gear needs a better understanding of its sales performance and profitability.
 The business wants to identify:
 - Which countries generate the highest profit?
@@ -26,6 +28,7 @@ The business wants to identify:
 - Data Visualization
 
 **4 Data Cleaning & Preparation**
+
 The following preparation steps were performed in Excel:
 1. Reviewed the dataset structure and columns.
 2. Checked date and numerical data formats.
@@ -46,6 +49,7 @@ The following preparation steps were performed in Excel:
 - KPI Cards for business performance
 
 **6 Key Business Insights**
+
 Based on the dashboard:
 - Total Revenue: $645,223
 - Total Gross Profit: $296,384
@@ -55,4 +59,4 @@ Based on the dashboard:
 - Total COGS: $348,839
 
 **7 Screenshot of Dashboard**
-https://github.com/tejashaladkar/NEXORA-Outdoor-Gear-Sales-Profitability-Dashboard/blob/main/NEXORA%20Outdoor%20Gear%20Dashboard%20image.png
+ ![Dashboard Preview].(https://github.com/tejashaladkar/NEXORA-Outdoor-Gear-Sales-Profitability-Dashboard/blob/main/NEXORA%20Outdoor%20Gear%20Dashboard%20image.png)
